@@ -1,5 +1,7 @@
 /**
 * YesWeHack - Vulnerable code snippets
+*
+
 */
 
 const db = require('./ignore/db/db.js');
